@@ -1,0 +1,88 @@
+body {
+    display: flex;
+    width: 100%;
+    flex-basis: 1512px;
+    flex-direction: column;
+
+
+}
+
+:root {
+    --primary-color: #D9D9D9;
+    --secondary-color: #A9A8A8;
+    --third-color: #817B7B;
+    --fourth-color: #544F4F;
+    --fifth-color: #B8B3B3;
+}
+
+
+
+.container1 {
+    display: flex;
+    width: 1512px;
+    height: 98.2px;
+    background-color: var(--primary-color);
+    text-align: center;
+
+
+}
+
+.container2 {
+    display: flex;
+    width: 503.99px;
+    height: 785.6px;
+    background-color: var(--secondary-color);
+    text-align: center;
+
+
+}
+
+.container3 {
+    display: flex;
+    width: 503.99px;
+    height: 785.6px;
+    background-color: var(--third-color);
+    text-align: center;
+
+
+}
+
+.container4 {
+    display: flex;
+    width: 503.99px;
+    height: 785.6px;
+    background-color: var(--fourth-color);
+    text-align: center;
+
+
+
+
+}
+
+.container {
+    display: flex;
+    flex-direction: row;
+
+
+
+}
+
+.container5 {
+    display: flex;
+    width: 1512px;
+    height: 98.2px;
+    background-color: var(--fifth-color);
+
+}
+
+.container1,
+.container2,
+.container3,
+.container4,
+.container5 {
+    display: flex;
+    justify-content: center;/* по горизонталі */
+    align-items: center;/* по вертикалі */
+    text-align: center;
+
+}
